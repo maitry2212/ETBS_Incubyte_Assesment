@@ -1,0 +1,1 @@
+{"root":["./src/app.test.tsx","./src/app.tsx","./src/authcontext.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/pages/adminpage.tsx","./src/pages/authpage.tsx","./src/pages/bookingspage.tsx","./src/pages/eventspage.tsx","./src/test/setup.ts"],"version":"5.9.3"}

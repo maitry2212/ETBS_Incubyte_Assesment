@@ -2,14 +2,10 @@ fastapi
 uvicorn[standard]
 pydantic
 pydantic-settings
-email-validator
+python-dotenv
 sqlalchemy
-alembic
 psycopg[binary]
 pyjwt
 bcrypt
 pytest
-pytest-cov
 httpx
-ruff
-black
