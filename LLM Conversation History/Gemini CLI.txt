@@ -1,0 +1,583 @@
+Gemini CLI : """
+
+
+Gemini CLI v0.73.0
+   ▝▜▄
+  ▗▟▀    Authenticated with gemini-api-key /auth
+ ▝▀
+
+
+Tips for getting started:
+1. /help for more information
+2. Ask coding questions, edit code or run commands
+3. Be specific for the best results
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+ > create database connection and testing very simple remove all alembic and all these complex parts simple    
+   and easy and less code to manage remove all unecessary code keep only essential code for final requirements 
+▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
+✕ [API Error: You have exhausted your daily quota on this model.]
+  Please wait and try again later. To increase your limits, request a quota increase through AI Studio, or
+  switch to another /auth method
+
+
+ℹ This request failed. Press F12 for diagnostics, or run /settings and change "Error Verbosity" to full for
+  full details.
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+ > /model
+▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+ > create database connection and testing very simple remove all alembic and all these complex parts simple    
+   and easy and less code to manage remove all unecessary code keep only essential code for final requirement  
+▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
+
+  Simplifying Backend Database & Testing: 
+  Analyze the current backend codebase, remove Alembic and complex parts, simplify database connection and     
+  testing, and keep only essential code.
+
+  ✓  ReadFolder  backend → Found 8 item(s). (1 ignored)
+  ✓  ReadFile  backend\requirements.txt
+  ✓  ReadFolder  backend/app → Found 6 item(s).
+  ✓  ReadFolder  backend/tests → Found 6 item(s).
+  ✓  ReadFile  README.md
+  ✓  ReadFile  DOCS\SRS.md → Read lines 1-150 of 165 from DOCS/SRS.md
+  ✓  ReadFile  backend\app\database.py
+  ✓  ReadFile  backend\app\core\config.py
+  ✓  ReadFile  backend\app\models\user.py
+  ✓  ReadFile  backend\app\models\event.py
+  ✓  ReadFile  backend\app\models\booking.py
+  ✓  ReadFile  backend\app\models\__init__.py
+  ✓  ReadFile  backend\app\main.py
+  ✓  ReadFile  backend\tests\conftest.py
+  ✓  ReadFile  backend\tests\factories.py
+  ✓  ReadFile  backend\tests\test_health.py
+  ✓  ReadFile  backend\tests\test_models.py
+  ✓  ReadFile  backend\app\main.py
+  ✓  FindFiles  '**/*' within backend → Found 21 matching file(s)
+  ✓  ReadFolder  frontend → Directory is empty.
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  Shell pytest                                    │
+│                                                                                                         │
+│ ... first 9 lines hidden (Ctrl+O to show) ...                                    │
+│ plugins: anyio-4.11.0, Faker-40.8.0, hydra-core-1.3.2, langsmith-0.7.16, asyncio-1.3.0                  │
+│ asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loo │
+│ p_scope=function                                    │
+│ collected 6 items                                                                                       │
+│                                                                                                         │
+│ tests\test_health.py ...                                                                        [ 50%]  │
+│ tests\test_models.py ...                                                                        [100%]  │
+│                                                                                                         │
+│ ========================================= 6 passed in 1.10s ==========================================  │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  Shell Remove-Item -Recurse -Force alembic; Remove-Item -Force alembic.ini                            │
+│                                                                                                         │
+│                                      │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+  ✓  WriteFile  requirements.txt → Accepted (+8, -15)
+
+       1 - fastapi
+       2 - uvicorn[standard]
+       3 - pydantic
+       4 - pydantic-settings
+       5 - email-validator
+       6 - sqlalchemy
+       7 - alembic
+       8 - psycopg[binary]
+       9 - pyjwt
+      10 - bcrypt
+      11 - pytest
+      12 - pytest-cov
+      13 - httpx
+      14 - ruff
+      15 - black
+       1 + fastapi
+       2 + uvicorn[standard]
+       3 + pydantic
+       4 + sqlalchemy
+       5 + pyjwt
+       6 + bcrypt
+       7 + pytest
+       8 + httpx
+
+  ✓  WriteFile  config.py → Accepted (+11, -14)
+
+       1 - from pydantic_settings import BaseSettings
+       2 - 
+       3 - class Settings(BaseSettings):
+       4 -     database_url: str = "sqlite:///etbs.db"
+       5 -     test_database_url: str = "sqlite+pysqlite:///:memory:"
+       6 -     jwt_secret: str = "secret"
+       7 -     jwt_expires_minutes: int = 60
+       8 -     cors_origins: str = "http://localhost:5173"
+       9 - 
+      10 -     class Config:
+      11 -         env_file = None
+      12 -         extra = "ignore"
+      13 - 
+      14 - settings = Settings()
+       1 + from pydantic_settings import BaseSettings
+       2 + 
+       3 + class Settings(BaseSettings):
+       4 +     database_url: str = "sqlite:///etbs.db"
+       5 +     jwt_secret: str = "secret-key"
+       6 + 
+       7 +     class Config:
+       8 +         env_file = None
+       9 +         extra = "ignore"
+      10 + 
+      11 + settings = Settings()
+
+  ✓  WriteFile  requirements.txt → Accepted (+9, -8)
+
+      1 - fastapi
+      2 - uvicorn[standard]
+      3 - pydantic
+      4 - sqlalchemy
+      5 - pyjwt
+      6 - bcrypt
+      7 - pytest
+      8 - httpx
+      1 + fastapi
+      2 + uvicorn[standard]
+      3 + pydantic
+      4 + pydantic-settings
+      5 + sqlalchemy
+      6 + pyjwt
+      7 + bcrypt
+      8 + pytest
+      9 + httpx
+
+  ✓  WriteFile  database.py → Accepted (+18, -15)
+
+       1 - from sqlalchemy import create_engine
+       2 - from sqlalchemy.orm import sessionmaker, declarative_base
+       3 - from app.core.config import settings
+       4 - 
+       5 - engine = create_engine(settings.database_url, echo=False)
+       6 - SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
+       7 - 
+       8 - Base = declarative_base()
+       9 - 
+      10 - def get_db():
+      11 -     db = SessionLocal()
+      12 -     try:
+      13 -         yield db
+      14 -     finally:
+      15 -         db.close()
+       1 + from sqlalchemy import create_engine
+       2 + from sqlalchemy.orm import sessionmaker, declarative_base
+       3 + from app.core.config import settings
+       4 + 
+       5 + engine = create_engine(
+       6 +     settings.database_url,
+       7 +     connect_args={"check_same_thread": False} if "sqlite" in settings.database_url else {}
+       8 + )
+       9 + SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
+      10 + 
+      11 + Base = declarative_base()
+      12 + 
+      13 + def get_db():
+      14 +     db = SessionLocal()
+      15 +     try:
+      16 +         yield db
+      17 +     finally:
+      18 +         db.close()
+
+  ✓  WriteFile  conftest.py → Accepted (+19, -21)
+
+       1 - import pytest
+       2 - from sqlalchemy import create_engine
+       3 - from sqlalchemy.orm import sessionmaker
+       4 - from app.database import Base
+       5 - from app.core.config import settings
+       6 - 
+       7 - if settings.test_database_url and settings.database_url and settings.test_database_url ==
+         settings.database_url:
+       8 -     raise RuntimeError("TEST_DATABASE_URL must not equal DATABASE_URL!")
+       9 - 
+      10 - test_engine = create_engine(settings.test_database_url, echo=False)
+      11 - TestingSessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=test_engine)
+      12 - 
+      13 - @pytest.fixture(scope="function", autouse=True)
+      14 - def db_session():
+      15 -     Base.metadata.create_all(bind=test_engine)
+      16 -     session = TestingSessionLocal()
+      17 -     try:
+      18 -         yield session
+      19 -     finally:
+      20 -         session.close()
+      21 -         Base.metadata.drop_all(bind=test_engine)
+       1 + import pytest
+       2 + from sqlalchemy import create_engine
+       3 + from sqlalchemy.orm import sessionmaker
+       4 + from app.database import Base
+       5 + 
+       6 + TEST_DATABASE_URL = "sqlite:///:memory:"
+       7 + 
+       8 + test_engine = create_engine(TEST_DATABASE_URL, connect_args={"check_same_thread": False})
+       9 + TestingSessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=test_engine)
+      10 + 
+      11 + @pytest.fixture(scope="function", autouse=True)
+      12 + def db_session():
+      13 +     Base.metadata.create_all(bind=test_engine)
+      14 +     session = TestingSessionLocal()
+      15 +     try:
+      16 +         yield session
+      17 +     finally:
+      18 +         session.close()
+      19 +         Base.metadata.drop_all(bind=test_engine)
+
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  Shell pytest                                    │
+│                                                                                                         │
+│ ... first 9 lines hidden (Ctrl+O to show) ...                                    │
+│ plugins: anyio-4.11.0, Faker-40.8.0, hydra-core-1.3.2, langsmith-0.7.16, asyncio-1.3.0                  │
+│ asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loo │
+│ p_scope=function                                    │
+│ collected 6 items                                                                                       │
+│                                                                                                         │
+│ tests\test_health.py ...                                                                        [ 50%]  │
+│ tests\test_models.py ...                                                                        [100%]  │
+│                                                                                                         │
+│ ========================================= 6 passed in 0.83s ==========================================  │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  Shell git status                                    │
+│                                                                                                         │
+│ ... first 9 lines hidden (Ctrl+O to show) ...                                    │
+│         deleted:    backend/alembic/env.py                                    │
+│         deleted:    backend/alembic/script.py.mako                                    │
+│         deleted:    backend/alembic/versions/35b7098bbd78_initial_schema.py                             │
+│         modified:   backend/app/core/config.py                                    │
+│         modified:   backend/app/database.py                                    │
+│         modified:   backend/requirements.txt                                    │
+│         modified:   backend/tests/conftest.py                                    │
+│                                                                                                         │
+│ no changes added to commit (use "git add" and/or "git commit -a")                                    │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+  Completed Database & Testing Simplification: 
+  Finalizing the simplified database connection and testing setup without Alembic.
+
+
+ Press Ctrl+O to show more lines of the last response
+ ⠴ Thinking... (esc to cancel, 30s)                                                            ? for shortcuts 
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ auto-accept edits Shift+Tab to manual                                                        1 GEMINI.md file 
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+
+ Press Ctrl+O to show more lines of the last response
+ ⠴ Thinking... (esc to cancel, 30s)                                                            ? for shortcuts 
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ auto-accept edits Shift+Tab to manual                                                        1 GEMINI.md file 
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+ >   Type your message or @path/to/file
+▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
+  Completed Database & Testing Simplification: 
+  Finalizing the simplified database connection and testing setup without Alembic.
+
+✦ Successfully simplified the database connection and testing setup:
+
+   1. Removed Alembic: Deleted alembic.ini and the entire alembic/ directory.
+   2. Simplified Database & Config: Streamlined backend/app/database.py and backend/app/core/config.py for     
+      clean, straightforward SQLite connection handling.
+   3. Simplified Testing: Configured backend/tests/conftest.py with an in-memory SQLite database fixture       
+      (sqlite:///:memory:) that automatically creates and drops tables per test.
+   4. Cleaned Dependencies: Updated backend/requirements.txt to remove unnecessary migration packages.
+   5. Verification: All tests passed successfully (pytest).
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+ > connect with DB : ""import os
+   import asyncio
+   import re
+   from sqlalchemy import text
+   from dotenv import load_dotenv
+▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+ > async def async_main() -> None:
+       engine = create_async_engine(re.sub(r'^postgresql:', 'postgresql+psycopg:', os.getenv('DATABASE_URL')), 
+   echo=True)
+       async with engine.connec
+▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
+
+  ✓  ReadFile  .env.example
+  ✓  ReadFile  .env.example
+  ✓  ReadFile  .env.example
+  ✓  WriteFile  requirements.txt → Accepted (+11, -9)
+
+       1 - fastapi
+       2 - uvicorn[standard]
+       3 - pydantic
+       4 - pydantic-settings
+       5 - sqlalchemy
+       6 - pyjwt
+       7 - bcrypt
+       8 - pytest
+       9 - httpx
+       1 + fastapi
+       2 + uvicorn[standard]
+       3 + pydantic
+       4 + pydantic-settings
+       5 + python-dotenv
+       6 + sqlalchemy
+       7 + psycopg[binary]
+       8 + pyjwt
+       9 + bcrypt
+      10 + pytest
+      11 + httpx
+
+  ✓  WriteFile  requirements.txt → Accepted (+11, -11)
+
+       1 - fastapi
+       2 - uvicorn[standard]
+       3 - pydantic
+       4 - pydantic-settings
+       5 - python-dotenv
+       6 - sqlalchemy
+       7 - psycopg[binary]
+       8 - pyjwt
+       9 - bcrypt
+      10 - pytest
+      11 - httpx
+       1 + fastapi
+       2 + uvicorn[standard]
+       3 + pydantic
+       4 + pydantic-settings
+       5 + python-dotenv
+       6 + sqlalchemy
+       7 + psycopg[binary]
+       8 + pyjwt
+       9 + bcrypt
+      10 + pytest
+      11 + httpx
+
+  ✓  WriteFile  config.py → Accepted (+15, -11)
+
+       1 - from pydantic_settings import BaseSettings
+       2 - 
+       3 - class Settings(BaseSettings):
+       4 -     database_url: str = "sqlite:///etbs.db"
+       5 -     jwt_secret: str = "secret-key"
+       6 - 
+       7 -     class Config:
+       8 -         env_file = None
+       9 -         extra = "ignore"
+      10 - 
+      11 - settings = Settings()
+       1 + import os
+       2 + from dotenv import load_dotenv
+       3 + from pydantic_settings import BaseSettings
+       4 + 
+       5 + load_dotenv()
+       6 + 
+       7 + class Settings(BaseSettings):
+       8 +     database_url: str = os.getenv("DATABASE_URL", "sqlite:///etbs.db")
+       9 +     jwt_secret: str = os.getenv("JWT_SECRET", "secret-key")
+      10 + 
+      11 +     class Config:
+      12 +         env_file = ".env"
+      13 +         extra = "ignore"
+      14 + 
+      15 + settings = Settings()
+
+  ✓  WriteFile  database.py → Accepted (+25, -18)
+
+       1 - from sqlalchemy import create_engine
+       2 - from sqlalchemy.orm import sessionmaker, declarative_base
+       3 - from app.core.config import settings
+       4 - 
+       5 - engine = create_engine(
+       6 -     settings.database_url,
+       7 -     connect_args={"check_same_thread": False} if "sqlite" in settings.database_url else {}
+       8 - )
+       9 - SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
+      10 - 
+      11 - Base = declarative_base()
+      12 - 
+      13 - def get_db():
+      14 -     db = SessionLocal()
+      15 -     try:
+      16 -         yield db
+      17 -     finally:
+      18 -         db.close()
+       1 + import os
+       2 + import re
+       3 + from dotenv import load_dotenv
+       4 + from sqlalchemy import create_engine, text
+       5 + from sqlalchemy.orm import sessionmaker, declarative_base
+       6 + 
+       7 + load_dotenv()
+       8 + 
+       9 + raw_db_url = os.getenv("DATABASE_URL", "sqlite:///etbs.db")
+      10 + database_url = re.sub(r'^postgresql:', 'postgresql+psycopg:', raw_db_url)
+      11 + 
+      12 + engine = create_engine(
+      13 +     database_url,
+      14 +     connect_args={"check_same_thread": False} if "sqlite" in database_url else {}
+      15 + )
+      16 + 
+      17 + SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
+      18 + Base = declarative_base()
+      19 + 
+      20 + def get_db():
+      21 +     db = SessionLocal()
+      22 +     try:
+      23 +         yield db
+      24 +     finally:
+      25 +         db.close()
+
+  ✓  WriteFile  database.py → Accepted (+26, -25)
+
+       1 - import os
+       2 - import re
+       3 - from dotenv import load_dotenv
+       4 - from sqlalchemy import create_engine, text
+       5 - from sqlalchemy.orm import sessionmaker, declarative_base
+       6 - 
+       7 - load_dotenv()
+       8 - 
+       9 - raw_db_url = os.getenv("DATABASE_URL", "sqlite:///etbs.db")
+      10 - database_url = re.sub(r'^postgresql:', 'postgresql+psycopg:', raw_db_url)
+      11 - 
+      12 - engine = create_engine(
+      13 -     database_url,
+      14 -     connect_args={"check_same_thread": False} if "sqlite" in database_url else {}
+      15 - )
+      16 - 
+      17 - SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
+      18 - Base = declarative_base()
+      19 - 
+      20 - def get_db():
+      21 -     db = SessionLocal()
+      22 -     try:
+      23 -         yield db
+      24 -     finally:
+      25 -         db.close()
+       1 + import os
+       2 + import re
+       3 + from sqlalchemy import create_engine, text
+       4 + from sqlalchemy.orm import sessionmaker, declarative_base
+       5 + from dotenv import load_dotenv
+       6 + 
+       7 + load_dotenv()
+       8 + 
+       9 + raw_db_url = os.getenv("DATABASE_URL", "sqlite:///etbs.db")
+      10 + database_url = re.sub(r'^postgresql:', 'postgresql+psycopg:', raw_db_url)
+      11 + 
+      12 + engine = create_engine(
+      13 +     database_url,
+      14 +     connect_args={"check_same_thread": False} if "sqlite" in database_url else {}
+      15 + )
+      16 + 
+      17 + SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
+      18 + 
+      19 + Base = declarative_base()
+      20 + 
+      21 + def get_db():
+      22 +     db = SessionLocal()
+      23 +     try:
+      24 +         yield db
+      25 +     finally:
+      26 +         db.close()
+
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  Shell pytest                                    │
+│                                                                                                         │
+│ ... first 9 lines hidden (Ctrl+O to show) ...                                    │
+│ plugins: anyio-4.11.0, Faker-40.8.0, hydra-core-1.3.2, langsmith-0.7.16, asyncio-1.3.0                  │
+│ asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loo │
+│ p_scope=function                                    │
+│ collected 6 items                                                                                       │
+│                                                                                                         │
+│ tests\test_health.py ...                                                                        [ 50%]  │
+│ tests\test_models.py ...                                                                        [100%]  │
+│                                                                                                         │
+│ ========================================= 6 passed in 0.82s ==========================================  │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────╯    
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  Shell pytest                                    │
+│                                                                                                         │
+│ ... first 9 lines hidden (Ctrl+O to show) ...                                    │
+│ plugins: anyio-4.11.0, Faker-40.8.0, hydra-core-1.3.2, langsmith-0.7.16, asyncio-1.3.0                  │
+│ asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loo │
+│ p_scope=function                                    │
+│ collected 6 items                                                                                       │
+│                                                                                                         │
+│ tests\test_health.py ...                                                                        [ 50%]  │
+│ tests\test_models.py ...                                                                        [100%]  │
+│                                                                                                         │
+│ ========================================= 6 passed in 0.83s ==========================================  │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────╯    
+
+✦ Database connection has been configured with python-dotenv, environment variable loading, and regex URL
+  normalization (postgresql: to postgresql+psycopg:), while keeping the setup clean, lightweight, and easy to
+  maintain without Alembic. All tests passed successfully.
+
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  Shell pytest                                    │
+│                                                                                                         │
+│ ... first 9 lines hidden (Ctrl+O to show) ...                                    │
+│ plugins: anyio-4.11.0, Faker-40.8.0, hydra-core-1.3.2, langsmith-0.7.16, asyncio-1.3.0                  │
+│ asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loo │
+│ p_scope=function                                    │
+│ collected 6 items                                                                                       │
+│                                                                                                         │
+│ tests\test_health.py ...                                                                        [ 50%]  │
+│ tests\test_models.py ...                                                                        [100%]  │
+│                                                                                                         │
+│ ========================================= 6 passed in 0.81s ==========================================  │    
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────╯    
+  Database Connection Configured with Dotenv & URL Normalization: 
+  Completed database connection setup with dotenv and URL normalization.
+
+
+ Press Ctrl+O to show more lines of the last response
+ ⠼ Thinking... (esc to cancel, 47s)
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ auto-accept edits Shift+Tab to manual                                
+
+ Press Ctrl+O to show more lines of the last response
+ ⠴ Thinking... (esc to cancel, 47s)
+──────────────────────────────────────────────────────────────────────
+
+✕ [API Error: You exceeded your current quota, please check your plan 
+  and billing details. For more information on this error, head to:   
+  https://aistudio.google.com/docs/rate-limits. To monitor your       
+  current usage, head to: https://ai.dev/rate-limit.
+  * Quota exceeded for metric:
+  generativelanguage.googleapis.com/generate_content_free_tier_input_t
+  oken_count, limit: 250000, model: gemini-3.5-flash-lite,
+  description: Generate content input tokens per minute limit exceeded
+  on Free Tier. See https://aistudio.google.com/docs/rate-limits.     
+  Please retry in 42.490546206s.
+  Suggested retry after 42s.]
+  Please wait and try again later. To increase your limits, request a 
+  quota increase through AI Studio, or switch to another /auth method 
+
+
+ℹ This request failed. Press F12 for diagnostics, or run /settings and
+  change "Error Verbosity" to full for full details.
+✕ [API Error: You exceeded your current quota, please check your plan
+  and billing details. For more information on this error, head to:
+  https://aistudio.google.com/docs/rate-limits. To monitor your
+  current usage, head to: https://ai.dev/rate-limit. 
+  * Quota exceeded for metric:
+  generativelanguage.googleapis.com/generate_content_free_tier_input_t
+  oken_count, limit: 250000, model: gemini-3.5-flash-lite,
+  description: Generate content input tokens per minute limit exceeded
+  on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+  Please retry in 41.538573671s.
+  Suggested retry after 41s.]
+  Please wait and try again later. To increase your limits, request a
+  quota increase through AI Studio, or switch to another /auth method
+
+
+
+
+──────────────────────────────────────────────────────────────────────
+ auto-accept edits Shift+Tab to plan
+
+  1 GEMINI.md file
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+ >   Type your message or @path/to/file
+▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
+ workspace (/directory)   branch   sandbox                     /model 
+ ~\Desktop...Assesment    main     no sandbox   gemini-3.5-flash-lite """" 
