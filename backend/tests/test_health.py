@@ -24,3 +24,17 @@ def test_validation_error_format():
     data = response.json()
     assert data["error"]["code"] == "VALIDATION_ERROR"
     assert len(data["error"]["details"]) >= 1
+
+
+def test_cors_preflight_allows_vercel_origin():
+    origin = "https://etbs-incubyte-assesment-a9l6.vercel.app"
+    response = client.options(
+        "/api/auth/register",
+        headers={
+            "Origin": origin,
+            "Access-Control-Request-Method": "POST",
+            "Access-Control-Request-Headers": "content-type",
+        },
+    )
+    assert response.status_code == 200
+    assert response.headers.get("access-control-allow-origin") == origin

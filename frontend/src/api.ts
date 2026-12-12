@@ -7,7 +7,7 @@ import type {
   User,
 } from "./types";
 
-const BASE_URL = (import.meta.env.VITE_API_URL as string | undefined) ?? "";
+const BASE_URL = ((import.meta.env.VITE_API_URL as string | undefined) ?? "").replace(/\/+$/, "");
 
 export class ApiError extends Error {
   status: number;
