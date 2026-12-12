@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+email-validator
+sqlalchemy
+alembic
+psycopg[binary]
+pyjwt
+bcrypt
+pytest
+pytest-cov
+httpx
+ruff
+black
